@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk - Painel de Chamados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>HelpDesk</h2>
+            </div>
+
+            <nav>
+                <ul>
+                    <li class="active">Painel Principal</li>
+                    <li>Meus Chamados</li>
+                    <li>Configurações</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <h1>Abertura de Chamados</h1>
+                <p>Relate problemas técnicos para a equipe de suporte.</p>
+            </header>
+
+            <section class="form-section">
+                <div class="card form-card">
+                    <h3>Novo Chamado</h3>
+
+                    <div class="input-group">
+                        <label for="titulo">Resumo do Problema:</label>
+                        <input type="text" id="titulo" placeholder="Ex: A internet caiu na sala 3">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="descricao">Detalhes:</label>
+                        <textarea id="descricao" rows="4" placeholder="Descreva o que está acontecendo..."></textarea>
+                    </div>
+
+                    <button id="btnAbrir" class="btn-primary">Abrir Chamado</button>
+                </div>
+            </section>
+
+            <section class="list-section">
+                <h3>Chamados Recentes</h3>
+
+                <div id="gridChamados" class="grid-chamados">
+                </div>
+            </section>
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
